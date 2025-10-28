@@ -112,25 +112,26 @@ butoaneOm.addEventListener("click", (event) =>{
     pMic3.className="peuri"
     divRunda.id="div_urias"
     if (player===0){
-        pMic1.src="/Proiect 2/images/rock.png"
+        pMic1.src="./images/rock.png"
     }
     else if (player===1){
-        pMic1.src="/Proiect 2/images/file.png"
+        pMic1.src="./images/file.png"
     }
     else if (player===2){
-        pMic1.src="/Proiect 2/images/scissors.png"
+        pMic1.src="./images/scissors.png"
     }
     if (ai===0){
-        pMic3.src="/Proiect 2/images/rock.png"
+        pMic3.src="./images/rock.png"
     }
     else if (ai===1){
-        pMic3.src="/Proiect 2/images/file.png"
+        pMic3.src="./images/file.png"
     }
     else if (ai===2){
-        pMic3.src="/Proiect 2/images/scissors.png"
+        pMic3.src="./images/scissors.png"
     }
     pMicCentru2.textContent=`Round ${count}`
     count++
     divRunda.append(pMic1,pMicCentru2,pMic3)
     afisare.appendChild(divRunda)
+
 })
